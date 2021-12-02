@@ -11,3 +11,14 @@
 * Kivy for interactive visualization
 
 ### Steps for implementation:
+1. Use Music21 to get note information related to:
+   - part
+   - offset (timestamp of note)
+   - pitch height
+2. Send to kivy which then:
+   - visualizes the linear movement of the notes within each part
+   - hardcoded or randomized features to add interesting visuals
+   - slider to change tempo and therefore playback speed
+
+Project showcase:
+-- proof of concept using one song (BWV66.6?)
